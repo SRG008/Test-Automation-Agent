@@ -1,4 +1,4 @@
-# Test Automation Agent
+# Unit TestCase Generator
 
 An automated unit test writing app for VS Code. It connects to your GitHub Copilot, analyzes your whole repository, and writes unit tests for you on a new branch.
 
